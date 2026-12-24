@@ -3,19 +3,19 @@
 users:
   - default
 
-{% if cloudinit_disableroot is defined and cloudinit_disableroot is boolean %}
+{% if cloudinit_disableroot is defined and cloudinit_disableroot | string | length > 0 %}
 disable_root: {{ cloudinit_disableroot | bool | lower }}
 {% endif %}
 
-{% if cloudinit_preservehostname is defined and cloudinit_preservehostname is boolean %}
+{% if cloudinit_preservehostname is defined and cloudinit_preservehostname | string | length > 0 %}
 preserve_hostname: {{ cloudinit_preservehostname | bool | lower }}
 {% endif %}
 
-{% if cloudinit_aptpreservesourceslist is defined and cloudinit_aptpreservesourceslist is boolean %}
+{% if cloudinit_aptpreservesourceslist is defined and cloudinit_aptpreservesourceslist | string | length > 0 %}
 apt_preserve_sources_list: {{ cloudinit_aptpreservesourceslist | bool | lower }}
 {% endif %}
 
-{% if cloudinit_ssh_deletekeys is defined and cloudinit_ssh_deletekeys is boolean %}
+{% if cloudinit_ssh_deletekeys is defined and cloudinit_ssh_deletekeys | string | length > 0 %}
 ssh_deletekeys: {{ cloudinit_ssh_deletekeys | bool | lower }}
 {% endif %}
 
@@ -27,7 +27,7 @@ ssh_genkeytypes: {{ cloudinit_ssh_genkeytypes }}
 syslog_fix_perms: {{ cloudinit_syslog_fix_perms }}
 {% endif %}
 
-{% if cloudinit_disable_vmware_customization is defined and cloudinit_disable_vmware_customization is boolean %}
+{% if cloudinit_disable_vmware_customization is defined and cloudinit_disable_vmware_customization | string | length > 0 %}
 disable_vmware_customization: {{ cloudinit_disable_vmware_customization | bool | lower }}
 {% endif %}
 

@@ -33,6 +33,7 @@
           - "'runcmd' in cfg.cloud_config_modules"
           - "'scripts-user' in cfg.cloud_final_modules"
           - cfg.system_info.default_user.name | length > 0
+          - cfg.users == []
           - datasource.datasource_list == ['None']
 
     - name: Look for state left after the reset

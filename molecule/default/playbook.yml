@@ -30,3 +30,4 @@
         name: ansible-apps_cloudinit
       vars:
         cloudinit_manage_cfg: true
+        cloudinit_users: []

@@ -69,6 +69,7 @@ See [variables](/defaults/main.yml) for the full list with raw defaults.
 
 | Variable | Default | Description |
 |----------|---------|--------------|
+| `cloudinit_users` | `[default]` | Accounts created at the first boot (`users` directive). `default` is the default user of the distribution (`cloud-user`, `debian`, `ubuntu`), with sudo without password. `[]`: no account. |
 | `cloudinit_disableroot` | `true` | disable_root directive. |
 | `cloudinit_preservehostname` | `false` | preserve_hostname directive. |
 | `cloudinit_aptpreservesourceslist` | `true` | apt_preserve_sources_list directive. |

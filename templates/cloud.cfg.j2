@@ -1,7 +1,6 @@
 {{ ansible_managed | comment }}
 
-users:
-  - default
+users: {{ cloudinit_users | to_json }}
 
 {% if cloudinit_disableroot is defined and cloudinit_disableroot | string | length > 0 %}
 disable_root: {{ cloudinit_disableroot | bool | lower }}

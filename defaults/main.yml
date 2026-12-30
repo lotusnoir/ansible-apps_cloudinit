@@ -1,6 +1,11 @@
 ---
 cloudinit_manage_cfg: false
 
+# Accounts created at the first boot. "default" is the default user of the distribution (cloud-user, debian, ubuntu), with
+# sudo without password. []: no account
+cloudinit_users:
+  - default
+
 cloudinit_disableroot: true
 cloudinit_preservehostname: false
 cloudinit_aptpreservesourceslist: true
